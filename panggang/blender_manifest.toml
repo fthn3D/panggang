@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "panggang"
+version = "1.9.0"
+name = "Panggang"
+tagline = "One click map baking with infinite dilation"
+maintainer = "fthn3d"
+type = "add-on"
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Material", "Bake"]
+
+[permissions]
+files = "Save baked textures as PNG"
