@@ -1,35 +1,41 @@
 # Panggang
 
-Add-on Blender untuk bake texture map sekali klik. Butuh Blender 4.2 atau lebih baru.
+A one-click Blender add-on for baking texture maps. Requires Blender 4.2 or later.
 
-## Fitur
-- Map: BaseColor, Emission, AO, ID, Curvature, Position, Thickness, Normal
-- Bake per material (default) atau dari objek terpilih, termasuk High to Low
-- Padding: Dilation Infinite, Diffusion, Transparent, Default Color, atau Off
-- AO per objek (Same Object Only) dengan denoise
-- ID dari Material, Vertex Color, Mesh / Object, atau Loose Parts
-- Bake di background, bisa dibatalkan dengan Esc
-- Auto Save PNG, Clean Up Old Bakes, dan Delete Unused Bakes
+## Features
 
-## Instalasi
-1. Download `panggang-1.9.0.zip` dari halaman Releases. Jangan di-extract.
-2. Di Blender: **Edit > Preferences > Get Extensions**, buka menu panah di kanan atas, pilih **Install from Disk**.
-3. Kalau pernah install versi file `.py`, uninstall dulu.
+* Maps: BaseColor, Emission, AO, ID, Curvature, Position, Thickness, Normal
+* Bake per material (default) or from selected objects, including High to Low
+* Padding: Dilation Infinite, Diffusion, Transparent, Default Color, or Off
+* Per-object AO (Same Object Only) with denoise
+* ID from Material, Vertex Color, Mesh / Object, or Loose Parts
+* Background baking, cancelable with Esc
+* Auto Save PNG, Clean Up Old Bakes, and Delete Unused Bakes
 
-## Cara pakai
-1. Pastikan mesh punya UV, lalu simpan file .blend.
-2. Buka **3D View > N > Panggang** (Object Mode).
-3. Pilih map dan ukuran, lalu klik **Bake**.
+## Installation
 
-Hasilnya bernama `Material_Map`, contoh `FACE_AO`. Folder default: `//textures`.
+1. Download `panggang-1.9.0.zip` from the Releases page. Do not extract it.
+2. In Blender: **Edit > Preferences > Get Extensions**, open the dropdown arrow in the top-right corner, and select **Install from Disk**.
+3. If you previously installed the `.py` file version, uninstall it first.
 
-## Catatan
-- **Fake User** dan **Auto Save** default-nya mati. Gambar yang tidak dipakai akan hilang saat file dibuka ulang.
-- Default Samples 512. Turunkan kalau bake terlalu lama.
-- **Delete Unused Bakes** juga menghapus bake terbaru yang belum tersambung ke material.
+## Usage
+
+1. Make sure your mesh has UVs, then save the `.blend` file.
+2. Open **3D View > N > Panggang** (Object Mode).
+3. Choose the maps and resolution, then click **Bake**.
+
+Output images are named `Material_Map`, e.g., `FACE_AO`. Default folder: `//textures`.
+
+## Notes
+
+* **Fake User** and **Auto Save** are off by default. Unused images will be lost when the file is reopened.
+* Default Samples is 512. Lower it if baking takes too long.
+* **Delete Unused Bakes** also removes recent bakes that are not yet connected to a material.
 
 ## Build
-Zip isi folder `panggang/` (file-nya langsung di root zip).
 
-## Lisensi
+Zip the contents of the `panggang/` folder (files placed directly at the root of the zip).
+
+## License
+
 GPL-3.0-or-later. Copyright (C) 2026 fthn3d.
